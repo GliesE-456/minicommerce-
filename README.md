@@ -103,7 +103,7 @@ cd /var/www/minicommerce/backend
 docker compose --env-file .env -f docker-compose.yml up -d --build
 # Ensure environment variables are correctly set in .env on the server.
 
-###AUTHOR
+### AUTHOR
 GliesE-456
 
 
